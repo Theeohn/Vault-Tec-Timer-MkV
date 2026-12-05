@@ -10,8 +10,8 @@
   const C = {
     OPTIONS: ['TIMER', 'STOPWATCH'],
     TARGETS: [
-      'USER/VAULT_TIMER/timer.min.js',
-      'USER/VAULT_TIMER/stopwatch.min.js',
+      'USER/VAULT_TEC_TIMER/timer.min.js',
+      'USER/VAULT_TEC_TIMER/stopwatch.min.js',
     ],
     BOX_Y1: 252,
     BOX_Y2: 290,
@@ -22,7 +22,7 @@
 
   // 400x300 2bpp image streamed straight into the screen buffer
   function drawBackground() {
-    const f = E.openFile('USER/VAULT_TIMER/title.bin', 'r');
+    const f = E.openFile('USER/VAULT_TEC_TIMER/title.bin', 'r');
     const a = new Uint8Array(G.buffer);
     let o = 0;
     let b = f.read(2048);

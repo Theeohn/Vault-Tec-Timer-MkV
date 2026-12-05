@@ -13,7 +13,7 @@
   if (Pip.remove) Pip.remove();
   delete Pip.remove;
 
-  const TITLE = 'USER/VAULT_TIMER/title.min.js';
+  const TITLE = 'USER/VAULT_TEC_TIMER/title.min.js';
 
   // 400x300 2bpp off-screen buffer covering the visible part of the display.
   // It lives in CCM RAM above the 32KB audio ring buffer (same technique as

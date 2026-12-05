@@ -1,0 +1,457 @@
+[
+  {
+    "id": "bookit",
+    "name": "Book-It",
+    "author": "@Theeohn",
+    "version": "1.0.0",
+    "description": "A .txt file reader for your Pip-Boy. Auto-bookmarking per page change, supports sub-folders to help organize, and brightness control with the left wheel while reading.",
+    "icon": "bookit/assets/bookit.png",
+    "previews": [],
+    "tags": "reading,tool",
+    "type": "app",
+    "readme": "bookit/README.md",
+    "storage": [
+      {
+        "name": "USER/bookit.js",
+        "url": "bookit/app.min.js"
+      },
+      {
+        "name": "USER/BOOK_IT/subs.json",
+        "url": "bookit/assets/subs.json"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "customradio",
+    "name": "Custom Radio",
+    "author": "@CodyTolene",
+    "version": "3.3.3",
+    "description": "Custom Radio lets you browse and play your own `.wav` music files directly from the `/RADIO` folder and nested directories (playlists), giving you full control over your playlist for wasteland adventures.",
+    "icon": "customradio/assets/customradio.png",
+    "previews": [],
+    "tags": "media,system",
+    "type": "app",
+    "readme": "customradio/README.md",
+    "storage": [
+      {
+        "name": "USER/customradio.js",
+        "url": "customradio/app.min.js"
+      },
+      {
+        "name": "USER/CUSTOM_RADIO/customradio.min.js",
+        "url": "customradio/assets/customradio.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "diceroller",
+    "name": "Dice Roller",
+    "author": "@CodyTolene",
+    "version": "1.2.1",
+    "description": "Toss tabletop dice: D2, D4, D6, D8, D10, D12, D20, and D100. War never changes, but your roll might!",
+    "icon": "diceroller/assets/diceroller.png",
+    "previews": [
+      "diceroller/diceroller.mp4"
+    ],
+    "tags": "game,tool",
+    "type": "app",
+    "readme": "diceroller/README.md",
+    "storage": [
+      {
+        "name": "USER/diceroller.js",
+        "url": "diceroller/app.min.js"
+      },
+      {
+        "name": "USER/DICE_ROLLER/diceroller.min.js",
+        "url": "diceroller/assets/diceroller.min.js"
+      },
+      {
+        "name": "USER/DICE_ROLLER/coin-drop.wav",
+        "url": "diceroller/assets/coin-drop.wav"
+      },
+      {
+        "name": "USER/DICE_ROLLER/coin-flip.wav",
+        "url": "diceroller/assets/coin-flip.wav"
+      },
+      {
+        "name": "USER/DICE_ROLLER/dice-throw.wav",
+        "url": "diceroller/assets/dice-throw.wav"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "fileexplorer",
+    "name": "File Explorer",
+    "author": "@CodyTolene",
+    "version": "2.2.1",
+    "description": "Seamlessly browse your system's directories and view pre-approved images, videos, and text files. Designed for clarity, built for the future, just the way Vault-Tec intended.",
+    "icon": "fileexplorer/fileexplorer.png",
+    "previews": [
+      "fileexplorer/fileexplorer.mp4"
+    ],
+    "tags": "media,tool",
+    "type": "app",
+    "readme": "fileexplorer/README.md",
+    "storage": [
+      {
+        "name": "USER/fileexplorer.js",
+        "url": "fileexplorer/app.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "thegoat",
+    "name": "G.O.A.T.",
+    "author": "@Theeohn",
+    "version": "1.0.0",
+    "description": "A text-based recreation of the Vault 101 Generalized Occupational Aptitude Test (G.O.A.T.) from Fallout 3. This holotape recreates all 10 original test questions and answers. Your answers are tallied by skill, and at the end of the test you're assigned a Vault job.",
+    "icon": "thegoat/assets/thegoat.png",
+    "previews": [],
+    "tags": "quiz,fun",
+    "type": "app",
+    "readme": "thegoat/README.md",
+    "storage": [
+      {
+        "name": "USER/thegoat.js",
+        "url": "thegoat/app.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "mtgtracker",
+    "name": "MTG Life Counter",
+    "author": "@tylerjbartlett",
+    "version": "1.0.1",
+    "description": "A Pip-powered life counter for Magic the Gathering with standard 20 life games and 40/21 life Commander games for 1-4 players. 1-2 players recommended.",
+    "icon": "mtgtracker/mtgtracker.png",
+    "previews": [
+      "mtgtracker/mtgtracker.mp4"
+    ],
+    "tags": "game,tool",
+    "type": "app",
+    "readme": "mtgtracker/README.md",
+    "storage": [
+      {
+        "name": "USER/mtgtracker.js",
+        "url": "mtgtracker/mtgtracker.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "pipBoyNotes",
+    "name": "PipBoy Notes",
+    "author": "@gnargle",
+    "version": "1.0.0",
+    "description": "PipBoy Notes is a demo app intended to show off the new pipboy keyboard library, available for use for anyone in their apps.",
+    "icon": "notes/app.png",
+    "previews": [
+      "notes/notes.mp4"
+    ],
+    "tags": "notes,writing,tool",
+    "type": "app",
+    "readme": "notes/README.md",
+    "storage": [
+      {
+        "name": "USER/pipBoyNotes.js",
+        "url": "notes/pipBoyNotes.min.js"
+      },
+      {
+        "name": "node_modules/pbkb.js",
+        "url": "notes/assets/pbkb.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "piptube",
+    "name": "PipTube",
+    "author": "@CodyTolene",
+    "version": "1.0.0",
+    "description": "PipTube lets Vault residents browse holotapes and loop training films directly in the Pip-Boy's DATA interface, calibrated for the approved 340x210 viewport.",
+    "icon": "piptube/assets/piptube.png",
+    "previews": [
+      "piptube/piptube.mp4"
+    ],
+    "tags": "media,video",
+    "type": "app",
+    "readme": "piptube/README.md",
+    "storage": [
+      {
+        "name": "USER/piptube.js",
+        "url": "piptube/app.min.js"
+      },
+      {
+        "name": "USER/PIPTUBE/piptube.min.js",
+        "url": "piptube/assets/piptube.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "statsdisplay",
+    "name": "Stats Display",
+    "author": "@gnargle",
+    "version": "2.5.1",
+    "description": "The SPECIAL/Skills/Perks menu for the Pip-Boy 3000 Mk V.",
+    "icon": "statsdisplay/app.png",
+    "previews": [],
+    "tags": "system",
+    "type": "app",
+    "readme": "statsdisplay/README.md",
+    "storage": [
+      {
+        "name": "USER/statsdisplay.js",
+        "url": "statsdisplay/app.js"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/actionboy.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/actionboy.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/actiongirl.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/actiongirl.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/blackwidow.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/blackwidow.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/cannibal.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/cannibal.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/cherchez.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/cherchez.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/childatheart.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/childatheart.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/comprehension.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/comprehension.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/computerwhiz.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/computerwhiz.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/confirmedbachelor.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/confirmedbachelor.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/educated.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/educated.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/entomologist.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/entomologist.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/fortunefinder.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/fortunefinder.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/foureyes.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/foureyes.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/friendofthenight.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/friendofthenight.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/heaveho.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/heaveho.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/hunter.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/hunter.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/intensetraining.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/intensetraining.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/ladykiller.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/ladykiller.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/missfortune.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/missfortune.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/mysteriousstranger.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/mysteriousstranger.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/radchild.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/radchild.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/rapidreload.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/rapidreload.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/retention.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/retention.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/runngun.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/runngun.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/stealthgirl.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/stealthgirl.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/swiftlearner.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/swiftlearner.json"
+      },
+      {
+        "name": "USER/StatsDisplay/PERKS/ALL/weaponhandling.json",
+        "url": "statsdisplay/StatsDisplay/PERKS/ALL/weaponhandling.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/barter.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/barter.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/energyweapons.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/energyweapons.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/explosives.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/explosives.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/guns.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/guns.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/lockpicks.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/lockpicks.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/medicine.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/medicine.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/meleeweapons.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/meleeweapons.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/repair.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/repair.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/science.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/science.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/sneak.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/sneak.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/speech.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/speech.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/survival.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/survival.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SKILLS/unarmed.json",
+        "url": "statsdisplay/StatsDisplay/SKILLS/unarmed.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/aStrength.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/aStrength.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/bPerception.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/bPerception.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/cEndurance.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/cEndurance.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/dCharisma.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/dCharisma.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/eIntelligence.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/eIntelligence.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/fAgility.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/fAgility.json"
+      },
+      {
+        "name": "USER/StatsDisplay/SPECIAL/gLuck.json",
+        "url": "statsdisplay/StatsDisplay/SPECIAL/gLuck.json"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "sukechi",
+    "name": "Sukechi",
+    "author": "@Theeohn",
+    "version": "1.0.0",
+    "description": "Like an etch-a-sketch but for your Pip-Boy, with shades to choose from, plus an eraser! Autosaves your drawing to USER/SUKECHI/ every 45 seconds.",
+    "icon": "sukechi/assets/sukechi.png",
+    "previews": [],
+    "tags": "art,tool",
+    "type": "app",
+    "readme": "sukechi/README.md",
+    "storage": [
+      {
+        "name": "USER/sukechi.js",
+        "url": "sukechi/app.min.js"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "vaulttectimer",
+    "name": "Vault-Tec Timer",
+    "author": "@trekker87 @Theeohn",
+    "version": "1.0.0",
+    "description": "A countdown timer with customizable alerts, and a stopwatch with lap function.",
+    "icon": "vaulttectimer/assets/vaulttectimer.png",
+    "previews": [],
+    "tags": "tool,clock",
+    "type": "app",
+    "readme": "vaulttectimer/README.md",
+    "storage": [
+      {
+        "name": "USER/vaulttectimer.js",
+        "url": "vaulttectimer/app.min.js"
+      },
+      {
+        "name": "USER/VAULT_TEC_TIMER/title.min.js",
+        "url": "vaulttectimer/assets/title.min.js"
+      },
+      {
+        "name": "USER/VAULT_TEC_TIMER/timer.min.js",
+        "url": "vaulttectimer/assets/timer.min.js"
+      },
+      {
+        "name": "USER/VAULT_TEC_TIMER/stopwatch.min.js",
+        "url": "vaulttectimer/assets/stopwatch.min.js"
+      },
+      {
+        "name": "USER/VAULT_TEC_TIMER/title.bin",
+        "url": "vaulttectimer/assets/title.bin"
+      }
+    ],
+    "storageOptional": []
+  }
+]

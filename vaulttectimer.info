@@ -1,1 +1,1 @@
-{"files":"APPINFO/vaulttimer.info,USER/vaulttectimer.js,USER/VAULT_TIMER/title.min.js,USER/VAULT_TIMER/timer.min.js,USER/VAULT_TIMER/stopwatch.min.js,USER/VAULT_TIMER/title.bin","id":"vaulttimer","name":"Vault-Tec Timer","tags":"app","version":"2.0.0"}
+{"files":"APPINFO/vaulttectimer.info,USER/vaulttectimer.js,USER/VAULT_TEC_TIMER/title.min.js,USER/VAULT_TEC_TIMER/timer.min.js,USER/VAULT_TEC_TIMER/stopwatch.min.js,USER/VAULT_TEC_TIMER/title.bin","id":"vaulttectimer","name":"Vault-Tec Timer","tags":"app","version":"1.0.0"}

@@ -358,7 +358,7 @@
       .setFontAlign(0, 0)
       .drawString('TIMER PAUSED', 200, 139);
     G.flip();
-    V.goTo('USER/VAULT_TIMER/title.min.js');
+    V.goTo('USER/VAULT_TEC_TIMER/title.min.js');
   }
 
   // knob1 press — behavior depends on mode/pos
@@ -370,7 +370,7 @@
         draw();
       } else if (pos === 3) {
         V.ok();
-        V.goTo('USER/VAULT_TIMER/title.min.js');
+        V.goTo('USER/VAULT_TEC_TIMER/title.min.js');
       } else if (pos === 4) {
         startTimer();
       } else if (pos === 5 && alertType === 0) {
@@ -386,7 +386,7 @@
       V.ok();
       if (runRow === 0) runTicker();
       else if (runRow === 1) cancelTimer();
-      else V.goTo('USER/VAULT_TIMER/title.min.js');
+      else V.goTo('USER/VAULT_TEC_TIMER/title.min.js');
     } else if (mode === C.MODES.DONE) {
       stopAlarm();
       mode = C.MODES.SET;

@@ -150,7 +150,7 @@
     stopTicker();
     running = false;
     V.ok();
-    V.goTo('USER/VAULT_TIMER/title.min.js');
+    V.goTo('USER/VAULT_TEC_TIMER/title.min.js');
   }
 
   function doReset() {

@@ -48,7 +48,7 @@ A countdown timer with customizable alerts, and a stopwatch with lap function.
 Select `START`/`STOP` to run the stopwatch and `LAP` to record a lap. Turn the
 right wheel to reach `MENU` and `RESET`, or to page through laps.
 
-### License(s)
+### License
 
 This app is licensed under the MIT License. See
 [MIT](https://opensource.org/license/mit/) for more information.
