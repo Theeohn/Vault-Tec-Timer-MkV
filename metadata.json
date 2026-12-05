@@ -1,17 +1,29 @@
 {
-  "id": "bookit",
-  "name": "Book-It",
-  "author": "@Theeohn",
+  "id": "vaulttectimer",
+  "name": "Vault-Tec Timer",
+  "author": "@trekker87 @Theeohn",
   "version": "1.0.0",
-  "description": "A .txt file reader for your Pip-Boy. Auto-bookmarking per page change, supports sub-folders to help organize, and brightness control with the left wheel while reading.",
-  "icon": "assets/bookit.png",
+  "description": "A countdown timer with customizable alerts, and a stopwatch with lap function.",
+  "icon": "assets/vaulttectimer.png",
   "previews": [],
-  "tags": "reading,tool",
+  "tags": "tool,clock",
   "type": "app",
   "readme": "README.md",
   "storage": [
-    { "name": "USER/bookit.js", "url": "app.min.js" },
-    { "name": "USER/BOOK_IT/subs.json", "url": "assets/subs.json" }
+    { "name": "USER/vaulttectimer.js", "url": "app.min.js" },
+    {
+      "name": "USER/VAULT_TEC_TIMER/title.min.js",
+      "url": "assets/title.min.js"
+    },
+    {
+      "name": "USER/VAULT_TEC_TIMER/timer.min.js",
+      "url": "assets/timer.min.js"
+    },
+    {
+      "name": "USER/VAULT_TEC_TIMER/stopwatch.min.js",
+      "url": "assets/stopwatch.min.js"
+    },
+    { "name": "USER/VAULT_TEC_TIMER/title.bin", "url": "assets/title.bin" }
   ],
   "storageOptional": []
 }

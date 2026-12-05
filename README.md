@@ -1,62 +1,51 @@
-# Book-It
+# Vault-Tec Timer
 
 ### Info
 
-**Author:** Theeohn
+**Authors:** trekker87, Theeohn
 
 **Website(s):**
 
-- [YouTube Channel](https://www.youtube.com/@TheeohnM)
-- [GitHub](https://github.com/Theeohn)
+- [Theeohn's YouTube Channel](https://www.youtube.com/@TheeohnM)
+- [Theeohn's GitHub](https://github.com/Theeohn)
+- [trekker87's GitHub](https://github.com/trekker87)
 - [Pip-Boy](https://www.Pip-Boy.com)
 - [Pip-Boy 3000 Mk V Apps](https://github.com/CodyTolene/pip-boy-3000-mk-v-apps)
-- [Book-It for the Pip-Boy 3000A](https://github.com/Theeohn/Book-It-3000a)
+- [Vault-Tec Timer for the Pip-Boy 3000A](https://github.com/Theeohn/Vault-Tec-Timer-3000a)
 
 ### Description
 
-A `.txt` file reader for your Pip-Boy. Supports sub-folders to help organize,
-and brightness control with the left wheel while reading. Auto-bookmarks on
-every page change with two small files next to the `.txt` file you're reading: a
-`.sav` (your page) and an `.idx` (where each page starts, kept on the SD card so
-long books don't use up the Pip-Boy's memory). Each visit to the library shows a
-random line of flavor text from `USER/BOOK_IT/subs.json`.
+A countdown timer with customizable alerts, and a stopwatch with lap function.
 
 ### Controls
 
-| Input                   | Library                 | Reading                 |
-| ----------------------- | ----------------------- | ----------------------- |
-| Top-left knob (rotate)  | Scroll the list         | Change brightness       |
-| Top-left knob (press)   | Open a folder or `.txt` | Return to the library   |
-| Top-right knob (rotate) | Scroll the list         | Previous / next page    |
-| Top-right torch button  | Cycle screen brightness | Cycle screen brightness |
-| Mode dial               | Leave the app           | Leave the app           |
+| Input                   | Action                                                        |
+| ----------------------- | ------------------------------------------------------------- |
+| Top-left knob (rotate)  | Moves between buttons and changes the timer's time.           |
+| Top-left knob (press)   | Selects the highlighted button, or starts/stops time editing. |
+| Top-right knob (rotate) | Moves between buttons, alert types, and laps.                 |
+| Top-right torch button  | Cycles screen brightness.                                     |
+| Mode dial               | Leaves the app.                                               |
 
-Select `< EXIT` at the top of the library to return to `INV > APPS`, or `< BACK`
-to go up a folder.
+### Timer
 
-### Instructions
+1. Highlight the hours, minutes, or seconds and press the left wheel to edit it,
+   then turn the left wheel to change the value. Press again to finish.
+2. Pick an alert type on the `ALERT TYPE` bar, then select `START`.
+3. While running, `MENU` pauses the countdown and returns to the title screen.
+   Choose `TIMER` again to resume or cancel it.
 
-1. Create a `TXT` folder in the root of the SD card (Book-It creates it for you
-   the first time it runs).
-2. Copy your `.txt` files into `TXT`, or into sub-folders inside it (e.g.
-   `TXT/Fallout/`). Sub-folders can be nested.
-3. Open `INV > APPS > Book-It`, pick a file, and start reading. Your page is
-   saved automatically, so the book reopens where you left off.
+### Alert Types
 
-### Tips
+- **SOUND** — Loops a sound from the `ALARM` folder on the SD card (a file with
+  "klaxon" in its name is chosen by default). Press the left wheel on the alert
+  bar to browse sounds. If no `.wav` files are found, a built-in beep is used.
+- **SCREEN FLASH** — Flashes the whole screen on and off at full brightness.
 
-- Plain ASCII text displays best. Windows (CRLF) line endings and tabs are fine.
-- Keep folder and file names short so the full path stays manageable.
-- Delete a book's `.sav` file to start it over from page 1. Its `.idx` is
-  rebuilt as you read.
-- If a book's file changes, Book-It notices and starts it over from page 1.
-- Add your own flavor text by editing `USER/BOOK_IT/subs.json` (a JSON array of
-  strings).
+### Stopwatch
 
-### Credits
-
-- Claude threw most of this together, I'm no programmer but I edited a lot by
-  hand.
+Select `START`/`STOP` to run the stopwatch and `LAP` to record a lap. Turn the
+right wheel to reach `MENU` and `RESET`, or to page through laps.
 
 ### License
 
