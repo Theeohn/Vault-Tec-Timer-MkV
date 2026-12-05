@@ -40,8 +40,7 @@ A countdown timer with customizable alerts, and a stopwatch with lap function.
 - **SOUND** — Loops a sound from the `ALARM` folder on the SD card (a file with
   "klaxon" in its name is chosen by default). Press the left wheel on the alert
   bar to browse sounds. If no `.wav` files are found, a built-in beep is used.
-- **SCREEN FLASH** — Flashes the whole screen at full brightness, since the Mk
-  V's torch is its screen.
+- **SCREEN FLASH** — Flashes the whole screen on and off at full brightness.
 
 ### Stopwatch
 

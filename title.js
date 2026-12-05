@@ -13,8 +13,9 @@
       'USER/VAULT_TEC_TIMER/timer.min.js',
       'USER/VAULT_TEC_TIMER/stopwatch.min.js',
     ],
-    BOX_Y1: 252,
-    BOX_Y2: 290,
+    // Kept 8px inside the display so the screen bezel doesn't cover them
+    BOX_Y1: 250,
+    BOX_Y2: 288,
   };
 
   let selected = 0;

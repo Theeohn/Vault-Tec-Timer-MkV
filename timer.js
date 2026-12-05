@@ -9,7 +9,7 @@
   const G = V.G;
   const C = {
     MODES: { SET: 0, RUNNING: 1, PAUSED: 2, DONE: 3 },
-    ALERT_TYPES: ['SOUND', 'FLASH'],
+    ALERT_TYPES: ['SOUND', 'SCREEN FLASH'],
     SOUND_DIRS: ['ALARM', 'SOUND/ALARM'],
     BEEP: 'BEEP', // built-in sound, used when no .wav files are found
     FIELD_X: [112, 200, 288], // same coordinates as stopwatch.js's time fields
@@ -17,23 +17,25 @@
     FIELD_LABELS: ['h', 'm', 's'], // lowercase, matching stopwatch.js
     FIELD_BOX_HALF: 20, // field highlight box half-height
 
+    // Everything sits at least 8px inside the display, clear of the bezel.
     // MENU/START share one row directly above the ALERT bar, side by side -
     // MENU keeps its normal size, START is enlarged (bigger text, taller box)
-    ROW_Y1: 202,
-    ROW_Y2: 236,
+    ROW_Y1: 197,
+    ROW_Y2: 231,
     MENU_W: 50,
     START_W: 90,
     PAIR_GAP: 12, // gap between the MENU and START boxes
 
-    ALERT_Y1: 246,
-    ALERT_Y2: 270,
+    ALERT_Y1: 241,
+    ALERT_Y2: 265,
+    ALERT_MAX_W: 340, // widest the ALERT TYPE label may get, in pixels
   };
 
   const fs = require('fs');
   const S = V.store.timer || {};
   let mode = S.p ? C.MODES.PAUSED : C.MODES.SET;
   let time = S.t || [0, 0, 0]; // hours, minutes, seconds
-  let alertType = S.a || 0; // 0 = SOUND, 1 = FLASH
+  let alertType = S.a || 0; // 0 = SOUND, 1 = SCREEN FLASH
   let soundDir = C.SOUND_DIRS[0];
   let soundFiles = [];
   let soundIdx = 0;
@@ -81,7 +83,7 @@
     G.setFontMonofonto18();
     while (
       n.length > 1 &&
-      G.stringWidth('<  ALERT TYPE: ' + n + '...  >') > 340
+      G.stringWidth('<  ALERT TYPE: ' + n + '...  >') > C.ALERT_MAX_W
     )
       n = n.slice(0, -1);
     if (n !== (dot > 0 ? name.slice(0, dot) : name).toUpperCase()) n += '...';
@@ -244,8 +246,8 @@
     }
   }
 
-  // With the FLASH alert, every other half-second the whole screen lights up
-  // (the Mk V's torch is its screen) with the text knocked out in black.
+  // With the SCREEN FLASH alert, every other half-second the whole screen
+  // lights up at full brightness with the text knocked out in black.
   function drawDone() {
     if (flashOn) G.setColor(3).fillRect(0, 0, 399, 299);
     G.setColor(flashOn ? 0 : 3)
@@ -284,9 +286,9 @@
     Pip.audioStop();
   }
 
-  // FLASH: runs on a 500ms tick so the screen completes one full on/off cycle
-  // every second, at full brightness. SOUND: plays the selected .wav file from
-  // the ALARM folder on a loop until dismissed (or a built-in beep if none).
+  // SCREEN FLASH: runs on a 500ms tick so the screen completes one full on/off
+  // cycle every second, at full brightness. SOUND: plays the selected .wav file
+  // from the ALARM folder on a loop until dismissed (or a built-in beep if none).
   function startAlarm() {
     if (alertType === 1) {
       savedBrightness = Pip.brightness;

@@ -9,20 +9,21 @@
   const G = V.G;
   const C = {
     FIELD_X: [112, 200, 288],
+    // Everything sits at least 8px inside the display, clear of the bezel
     FIELD_Y: 124,
     FIELD_LABELS: ['h', 'm', 's'],
     SIDE_W: 44,
     MENU_CX: 60,
     RESET_CX: 340,
-    SIDE_Y1: 209,
-    SIDE_Y2: 233,
+    SIDE_Y1: 207,
+    SIDE_Y2: 231,
     START_W: 80,
-    START_Y1: 187,
-    START_Y2: 221,
-    LAP_Y1: 229,
-    LAP_Y2: 253,
-    LAPCOUNT_Y: 268,
-    LAPVIEW_Y: 287,
+    START_Y1: 185,
+    START_Y2: 219,
+    LAP_Y1: 227,
+    LAP_Y2: 251,
+    LAPCOUNT_Y: 266,
+    LAPVIEW_Y: 285,
   };
 
   let running = false;
